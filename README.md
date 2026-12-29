@@ -1,79 +1,76 @@
+
 <h1 align="center">Hello, I'm Aseef</h1>
 
 <p align="center">
-  <em>
-    Computer Science student at Toronto Metropolitan University<br>
-    Building full-stack web and mobile applications with a focus on software engineering and data-driven solutions.
-  </em>
+  <strong>Software Developer</strong>
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/aseefnazrul">LinkedIn</a> &bull;
+  Building web and mobile applications, with experience in database systems,<br>
+  machine learning and applied computer science.
+</p>
+
+<p align="center">
   <a href="https://aseef-portfolio.vercel.app">Portfolio</a> &bull;
+  <a href="https://www.linkedin.com/in/aseefnazrul">LinkedIn</a> &bull;
   <a href="mailto:aseef217@gmail.com">Email</a>
 </p>
 
 ---
 
-<h3 align="center">Languages &amp; Frameworks</h3>
+<h3 align="center">Languages</h3>
 
-<div align="center">
-<table bgcolor="#ffffff" cellpadding="8">
-  <tr align="center">
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" width="40" alt="Python"><br>Python
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" width="40" alt="Java"><br>Java
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/javascript/javascript-original.svg" width="40" alt="JavaScript"><br>JavaScript
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/typescript/typescript-original.svg" width="40" alt="TypeScript"><br>TypeScript
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" width="40" alt="React"><br>React/Native
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nextjs/nextjs-original.svg" width="40" alt="Next.js"><br>Next.js
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/rust/rust-original.svg" width="40" alt="Rust"><br>Rust
-    </td>
-  </tr>
-</table>
-</div>
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=python,java,c,js,ts,rust,bash&theme=dark" alt="Python, Java, C, JavaScript, TypeScript, Rust, Bash">
+</p>
 
-<h3 align="center">Tools &amp; Platforms</h3>
+<p align="center">
+  <sub>Python · Java · C · JavaScript · TypeScript · Rust · Bash</sub>
+</p>
 
-<div align="center">
-<table bgcolor="#ffffff" cellpadding="8">
-  <tr align="center">
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/git/git-original.svg" width="40" alt="Git"><br>Git
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" width="40" alt="Docker"><br>Docker
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" width="40" alt="PostgreSQL"><br>PostgreSQL
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" width="40" alt="MongoDB"><br>MongoDB
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" width="40" alt="Redis"><br>Redis
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/supabase/supabase-original.svg" width="40" alt="Supabase"><br>Supabase
-    </td>
-    <td width="75">
-      <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" width="40" alt="Tailwind CSS"><br>Tailwind
-    </td>
-    <td width="75">
-      <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/pandas/pandas-original.svg" width="40" alt="Pandas"><br>Pandas
-    </td>
-  </tr>
-</table>
-</div>
+<h3 align="center">Web &amp; Mobile</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=react,nextjs,html,css,tailwind&theme=dark" alt="React, Next.js, HTML, CSS, Tailwind CSS">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/expo/expo-original.svg" width="48" height="48" alt="Expo">
+</p>
+
+<p align="center">
+  <sub>React · React Native · Next.js · HTML · CSS · Tailwind CSS · Expo</sub>
+</p>
+
+<h3 align="center">Backend &amp; Databases</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=nodejs,flask,supabase,postgres,mysql,mongodb,redis&theme=dark" alt="Node.js, Flask, Supabase, PostgreSQL, MySQL, MongoDB, Redis">
+</p>
+
+<p align="center">
+  <sub>Node.js · Flask · Supabase · PostgreSQL · MySQL · MongoDB · Redis</sub>
+</p>
+
+<h3 align="center">Machine Learning &amp; Data</h3>
+
+<p align="center">
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/scikitlearn/scikitlearn-original.svg" width="42" height="42" alt="Scikit-learn">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/pandas/pandas-original.svg" width="42" height="42" alt="Pandas">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/numpy/numpy-original.svg" width="42" height="42" alt="NumPy">
+  &nbsp;
+  <img src="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/icons/matplotlib/matplotlib-original.svg" width="42" height="42" alt="Matplotlib">
+</p>
+
+<p align="center">
+  <sub>Scikit-learn · XGBoost · Pandas · NumPy · Matplotlib</sub>
+</p>
+
+<h3 align="center">Development Tools</h3>
+
+<p align="center">
+  <img src="https://skillicons.dev/icons?i=git,docker,androidstudio,vercel,cloudflare&theme=dark" alt="Git, Docker, Android Studio, Vercel, Cloudflare">
+</p>
+
+<p align="center">
+  <sub>Git · Docker · Android Studio · Vercel · Cloudflare</sub>
+</p>
